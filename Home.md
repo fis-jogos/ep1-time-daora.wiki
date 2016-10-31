@@ -97,12 +97,7 @@ Herói principal - Homem de altura média, com cabelo de cor preta, com vestimen
 * Soltar corda
 
 ## Scenes
-
-### Gameplay
-O jogador deve lançar a corda apertando a tecla espaço com intuito de acertar uma plataforma, o lançamento da corda é somente na horizontal acima da cabeça do jogador. Ao acertar o lançamento da corda, o jogador poderá subir e descer na corda com as teclas direcionais cima e baixo, movimentar-se para direita e esquerda com as teclas direita e esquerda e também poderá se soltar da corda apertando novamente a tecla espaço. As plataformas aparecerão em posições aleatórias.
-O jogador possui um score que vai aumentando de acordo com o tempo de sobrevivência dele. E o jogo também possui quatro níveis, que são alcançados de acordo com o score do jogador.
-
-## Main Menu
+### Main Menu
 O menu principal é composto por uma imagem de fundo, e duas opções em que o jogador poderá navegar e selecionar. A opção “New game” iniciará um novo jogo, e a opção “Exit” que fechará o jogo.
 
 ## Credits
