@@ -55,7 +55,7 @@ O jogador controla o seu personagem com as setas direcionais esquerda e direita 
 * Espaço: Jogador pula de uma plataforma a outra.
 
 ## Mechanics 
-	Pular de uma plataforma a outra, subir e descer na corda.
+Pular de uma plataforma a outra, subir e descer na corda.
 
 ## Sound
 
